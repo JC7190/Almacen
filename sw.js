@@ -2,7 +2,7 @@
 // IMPORTANTE: sube el número de CACHE cada vez que cambies iconos o tipos de letra.
 // Se abre siempre con la copia guardada (rápido y sin cobertura);
 // la versión nueva se baja por detrás y se ve en la siguiente apertura.
-const CACHE = "almacen-v10";
+const CACHE = "almacen-v11";
 const APP = ["./", "index.html", "manifest.json", "apple-touch-icon.png", "icon-192.png", "icon-512.png",
   "inter-tight-latin-500-normal.woff2", "inter-tight-latin-600-normal.woff2", "inter-tight-latin-700-normal.woff2", "inter-tight-latin-800-normal.woff2"];
 
